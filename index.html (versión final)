@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Madrid</title>
+</head>
+<body>
+
+<h1>Madrid</h1>
+<p><a href='#inicio'>Inicio</a> | <a href='#datos'>Datos importantes</a> | <a href='#que-hacer'>Qué hacer</a> | <a href='#que-comer'>Qué comer</a> | <a href='#test'>Test rápido</a></p>
+<hr>
+
+<div id='inicio'>
+<p>Madrid es la capital de España y la ciudad más grande del país. Está en el centro de la península, a unos 650 metros de altitud, y es famosa por sus museos, sus parques y por la vida que hay en sus calles a todas horas.</p>
+<p>En esta página encontrarás datos básicos, lugares para visitar, comida típica, vídeos y un pequeño test.</p>
+</div>
+
+<h2 id='datos'>Datos importantes</h2>
+<ul><li>Capital de España desde 1561.</li>
+<li>Unos 3,4 millones de habitantes en la ciudad.</li>
+<li>Está a unos 650 metros de altitud.</li>
+<li>El Km 0 de las carreteras españolas está en la Puerta del Sol.</li>
+<li>Su símbolo es el oso y el madroño.</li>
+<li>San Isidro, el patrón, se celebra el 15 de mayo.</li>
+</ul>
+<p>Madrid pasó a ser la capital en 1561, cuando el rey Felipe II instaló aquí la corte. Desde entonces la ciudad no ha dejado de crecer.</p>
+<p>Su símbolo es un oso apoyado en un madroño. Puedes ver su estatua en la Puerta del Sol, la plaza donde está el Km 0 desde el que se miden las carreteras de España.</p>
+
+<h2 id='que-hacer'>Qué hacer</h2>
+<h3>Museo del Prado</h3><p><img src='https://commons.wikimedia.org/wiki/Special:FilePath/Museo_del_Prado_2016_(25185969599).jpg?width=600' alt='Fachada del Museo del Prado, con su pórtico de columnas' width='600' style='max-width:100%;height:auto'></p>
+<p>El Museo del Prado abrió en 1819 y está en un edificio neoclásico diseñado por Juan de Villanueva. Guarda obras de Velázquez, Goya y El Greco, entre otros. Una de las más famosas es <i>Las Meninas</i>, de Velázquez. Reserva tiempo, porque tiene muchas salas.</p>
+<h3>Museo Reina Sofía</h3><p>Es el museo de arte moderno y contemporáneo. Su obra más conocida es el <i>Guernica</i>, de Picasso, pintado en 1937. Junto con el Prado y el Thyssen forma el Paseo del Arte.</p>
+<h3>Palacio Real</h3><p><img src='https://commons.wikimedia.org/wiki/Special:FilePath/Plaza_de_Oriente_(Madrid)._Palacio_Real.jpg?width=600' alt='Fachada oriental del Palacio Real de Madrid' width='600' style='max-width:100%;height:auto'></p>
+<p>Es la residencia oficial de la Corona, aunque la familia real no vive allí y el palacio se usa para actos de Estado. Se construyó entre 1738 y 1764 y es uno de los palacios más grandes de Europa.</p>
+<h3>Parque del Retiro</h3><p><img src='https://commons.wikimedia.org/wiki/Special:FilePath/Palacio_de_Velazquez_(Madrid)_01.jpg?width=600' alt='Palacio de Velázquez, en el parque del Retiro' width='600' style='max-width:100%;height:auto'></p>
+<p>El Retiro es el parque más conocido de la ciudad. Tiene un estanque donde se alquilan barcas, jardines y dos palacios: el Palacio de Velázquez, construido entre 1881 y 1883 (en la foto), y el Palacio de Cristal. Forma parte del Paisaje de la Luz, declarado Patrimonio Mundial por la UNESCO en 2021.</p>
+<h3>El Rastro</h3><p>Es el mercadillo de los domingos y festivos, en el barrio de La Latina. Conviene ir temprano, porque se llena de gente, y después tomar algo en una terraza.</p>
+<h3>Toledo y Segovia</h3><p>Son dos ciudades Patrimonio de la Humanidad a unos 30 minutos de Madrid en tren de alta velocidad. Son perfectas para una excursión de un día.</p>
+
+<h2 id='que-comer'>Qué comer</h2>
+<svg width='120' height='100' viewBox='0 0 120 100' role='img' aria-label='Dibujo de un plato de comida caliente' fill='none' stroke='black' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'><path d='M20 50 H100 Q100 90 60 90 Q20 90 20 50 Z'/><path d='M45 40 Q40 30 45 20 M60 40 Q55 30 60 20 M75 40 Q70 30 75 20'/></svg><p>En Madrid se come hacia las 14:00 o las 15:00 y se cena a partir de las 21:00. Estos son los platos más típicos:</p>
+<ul><li><b>Bocadillo de calamares:</b> el clásico de la zona de la Plaza Mayor.</li>
+<li><b>Cocido madrileño:</b> un plato de cuchara con garbanzos, verduras y carnes, que se sirve en tres partes.</li>
+<li><b>Tortilla de patatas:</b> se pide en cualquier bar de barrio.</li>
+<li><b>Churros con chocolate:</b> para desayunar o merendar.</li>
+</ul>
+
+<h2 id='test'>Test rápido</h2>
+<p>1. ¿Dónde está el Km 0?</p>
+<p>2. ¿Qué obra de Picasso está en el Reina Sofía?</p>
+<p>3. ¿Qué día se celebra San Isidro?</p>
+<p>4. ¿En qué museo está <i>Las Meninas</i>?</p>
+<p>5. ¿En qué año declaró la UNESCO el Paisaje de la Luz Patrimonio Mundial?</p>
+<p><i>Respuestas: 1. En la Puerta del Sol. 2. El Guernica. 3. El 15 de mayo. 4. En el Museo del Prado. 5. En 2021.</i></p>
+
+</body>
+</html>
